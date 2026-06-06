@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nature-figure-style"
+version = "0.1.0"
+description = "Matplotlib helper for Nature-inspired scientific figures."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "LGPL-3.0-or-later" }
+authors = [
+  { name = "Joao Gerd Zell de Mattos" }
+]
+keywords = [
+  "matplotlib",
+  "scientific-visualization",
+  "nature",
+  "publication",
+  "figures"
+]
+dependencies = [
+  "matplotlib>=3.5",
+  "numpy>=1.21"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "ruff>=0.5"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
